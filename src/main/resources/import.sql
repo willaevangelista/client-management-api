@@ -1,0 +1,15 @@
+INSERT INTO tb_client (name, cpf, income, birth_date, children) VALUES ('Ana Beatriz Souza', '12345678901', 4500.00, '1990-03-15', 2);
+INSERT INTO tb_client (name, cpf, income, birth_date, children) VALUES ('Carlos Eduardo Lima', '23456789012', 7800.50, '1985-07-22', 1);
+INSERT INTO tb_client (name, cpf, income, birth_date, children) VALUES ('Fernanda Oliveira Reis', '34567890123', 3200.00, '1995-11-08', 0);
+INSERT INTO tb_client (name, cpf, income, birth_date, children) VALUES ('Ricardo Alves Costa', '45678901234', 12500.00, '1978-02-14', 3);
+INSERT INTO tb_client (name, cpf, income, birth_date, children) VALUES ('Juliana Pereira Santos', '56789012345', 5600.75, '1992-06-30', 1);
+INSERT INTO tb_client (name, cpf, income, birth_date, children) VALUES ('Marcelo Henrique Rocha', '67890123456', 3900.00, '1988-09-05', 2);
+INSERT INTO tb_client (name, cpf, income, birth_date, children) VALUES ('Patrícia Gomes Ferreira', '78901234567', 6200.00, '1983-12-19', 2);
+INSERT INTO tb_client (name, cpf, income, birth_date, children) VALUES ('Bruno Cesar Martins', '89012345678', 2800.00, '1998-04-27', 0);
+INSERT INTO tb_client (name, cpf, income, birth_date, children) VALUES ('Camila Rodrigues Dias', '90123456789', 9100.00, '1980-01-10', 3);
+INSERT INTO tb_client (name, cpf, income, birth_date, children) VALUES ('Thiago Nascimento Silva', '01234567890', 4100.50, '1993-08-16', 1);
+INSERT INTO tb_client (name, cpf, income, birth_date, children) VALUES ('Larissa Cardoso Mendes', '13579246801', 5300.00, '1991-05-03', 1);
+INSERT INTO tb_client (name, cpf, income, birth_date, children) VALUES ('Rodrigo Barbosa Teixeira', '24681357902', 8700.00, '1975-10-25', 4);
+INSERT INTO tb_client (name, cpf, income, birth_date, children) VALUES ('Vanessa Almeida Ribeiro', '35792468013', 3600.00, '1996-02-11', 0);
+INSERT INTO tb_client (name, cpf, income, birth_date, children) VALUES ('Eduardo Correia Fonseca', '46803579124', 6800.25, '1987-07-07', 2);
+INSERT INTO tb_client (name, cpf, income, birth_date, children) VALUES ('Beatriz Monteiro Araújo', '57914680235', 4750.00, '1994-12-01', 1);
