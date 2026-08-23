@@ -45,6 +45,11 @@ public class ClientService {
         return new ClientDTO(client);
     }
 
+    @Transactional
+    public void delete(Long id) {
+        clientRepository.deleteById(id);
+    }
+
     public void copyDtoToEntity(ClientDTO clientDTO, Client entity) {
         entity.setName(clientDTO.getName());
         entity.setCpf(clientDTO.getCpf());
