@@ -2,6 +2,8 @@ package com.willaevangelista.clientmanagementapi.dto;
 
 import com.fasterxml.jackson.annotation.JsonPropertyOrder;
 import com.willaevangelista.clientmanagementapi.entities.Client;
+import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.PastOrPresent;
 
 import java.time.LocalDate;
 
@@ -9,9 +11,11 @@ import java.time.LocalDate;
 public class ClientDTO {
 
     private Long id;
+    @NotBlank(message = "Field name is required")
     private String name;
     private String cpf;
     private Double income;
+    @PastOrPresent(message = "Field birthDate cannot be a future date")
     private LocalDate birthDate;
     private Integer children;
 
