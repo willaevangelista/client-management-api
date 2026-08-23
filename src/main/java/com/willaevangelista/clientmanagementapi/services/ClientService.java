@@ -27,4 +27,21 @@ public class ClientService {
         return result.map(ClientDTO::new);
     }
 
+    @Transactional
+    public ClientDTO insert(ClientDTO clientDTO) {
+        Client client = new Client();
+        copyDtoToEntity(clientDTO, client);
+        client = clientRepository.save(client);
+
+        return new ClientDTO(client);
+    }
+
+    public void copyDtoToEntity(ClientDTO clientDTO, Client entity) {
+        entity.setName(clientDTO.getName());
+        entity.setCpf(clientDTO.getCpf());
+        entity.setIncome(clientDTO.getIncome());
+        entity.setBirthDate(clientDTO.getBirthDate());
+        entity.setChildren(clientDTO.getChildren());
+    }
+
 }
